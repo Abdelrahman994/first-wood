@@ -14,4 +14,4 @@ jobs:
       - name: checkout repository
         uses: actions/checkout@v7
       - name: list reporsitory files
-        uses: ls -la
+        run: ls -la
