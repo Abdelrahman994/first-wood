@@ -10,4 +10,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: print a welcome message
-        run: "Welcome to our first Github Actios Workflow!"
+        run: echo "Welcome to our first Github Actios Workflow!"
