@@ -11,3 +11,7 @@ jobs:
     steps:
       - name: print a welcome message
         run: echo "Welcome to our first Github Actios Workflow!"
+      - name: checkout repository
+        uses: actions/checkout@v7
+      - name: list reporsitory files
+        uses: ls -la
